@@ -1,0 +1,19 @@
+### login
+POST http://localhost:1234/login
+Content-Type: application/json
+
+{
+    "email": "email11@prueba.com",
+    "password": "5498ss94"
+}
+
+### registro
+POST http://localhost:1234/register
+Content-Type: application/json
+
+{
+    "email": "email11@prueba.com",
+    "name": "user hash uno Prueba",
+    "username": "userHashProb",
+    "password": "5498ss94"
+}
